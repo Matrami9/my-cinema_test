@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>My Cinema - Ajout de Film</title>
+    <style>
+        body { font-family: sans-serif; margin: 20px; }
+        form { display: flex; flex-direction: column; width: 300px; gap: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Ajouter un nouveau film</h1>
+    <form action="../backend/index.php?action=createMovie" method="POST">
+        <input type="text" name="title" placeholder="Titre du film" required>
+        <input type="number" name="duration" placeholder="Durée (en min)" required>
+        <input type="number" name="release_year" placeholder="Année de sortie" required>
+        <textarea name="description" placeholder="Description"></textarea>
+        <input type="text" name="genre" placeholder="Genre">
+        <input type="text" name="director" placeholder="Réalisateur">
+        
+        <button type="submit">Enregistrer le film</button>
+    </form>
+</body>
+</html>
